@@ -1,5 +1,5 @@
 // Canteen Qin - direct order submission to Google Sheets
-const GOOGLE_SCRIPT_URL = "https://docs.google.com/spreadsheets/d/1ONxwvQYZUrRKOsi0rf9QmHbzhScxXCHXgB-rvTMcrNE/edit?gid=877577859#gid=877577859";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxqjISRW2a7VCNta9B-eCOJ53oD6amCGTu_O7OrrD4LuGUx0KTHasmTY8XCRLYhj9t7/exec";
 
 const menu = [
  {id:1,name:"Ayam Geprek + Nasi",category:"Food",price:16000,stock:7,image:"https://commons.wikimedia.org/wiki/Special:FilePath/Ayam_Geprek.jpg?width=640"},
